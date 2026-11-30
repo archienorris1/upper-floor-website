@@ -44,7 +44,7 @@ const BRANDS: Brand[] = [
     logoHeight: 136,
     displayHeight: 28,
     blurb: 'UGC, animation and gifting ads.',
-    result: { value: '£82k', label: 'in Meta ad spend in 30 days' },
+    result: { value: '£130k', label: 'in Meta ad spend in 30 days' },
     videos: [
       'mello-1', 'mello-2', 'mello-3', 'mello-4', 'mello-5', 'mello-6',
       'mello-7', 'mello-8', 'mello-9', 'mello-10', 'mello-11',
