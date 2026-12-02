@@ -49,7 +49,9 @@ export async function POST(req: Request) {
   }
 
   const meta = (b.meta ?? {}) as Record<string, unknown>
-  const metadata: Record<string, string> = { source: 'workwithus-slots' }
+  // Which landing page booked: Signal keeps it with the lead. Anything unknown counts as /workwithus.
+  const source = str(b.source, 40) === 'coaches-slots' ? 'coaches-slots' : 'workwithus-slots'
+  const metadata: Record<string, string> = { source }
   for (const key of ['fbp', 'fbc', 'ua'] as const) {
     const v = str(meta[key], 400)
     if (v) metadata[key] = v

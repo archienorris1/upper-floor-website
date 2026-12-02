@@ -83,7 +83,36 @@ async function fetchSlots(): Promise<string[]> {
   }
 }
 
-export default function BookCall({ initialSlots }: { initialSlots: string[] }) {
+/** Wording that changes per landing page. Defaults are the /workwithus audit copy. */
+export type BookCallCopy = {
+  /** Small label above the chosen time, e.g. "Free ad account audit · 30 min". */
+  badge: string
+  /** Label above the day strip. */
+  heading: string
+  submit: string
+  spendError: string
+  bookedNote: string
+  /** Tagged on the Cal booking so Signal can tell the pages apart. */
+  source: 'workwithus-slots' | 'coaches-slots'
+}
+
+const DEFAULT_COPY: BookCallCopy = {
+  badge: 'Free ad account audit · 30 min',
+  heading: 'Free audit · 30 min · Google Meet',
+  submit: 'Book my free audit →',
+  spendError: 'Pick your monthly Meta spend so we can prep the audit.',
+  bookedNote: 'Have your ad account handy and we’ll take it from there.',
+  source: 'workwithus-slots',
+}
+
+export default function BookCall({
+  initialSlots,
+  copy: copyOverride,
+}: {
+  initialSlots: string[]
+  copy?: Partial<BookCallCopy>
+}) {
+  const copy = { ...DEFAULT_COPY, ...copyOverride }
   const [slots, setSlots] = useState(initialSlots)
   const [loaded, setLoaded] = useState(initialSlots.length > 0)
   const [tz, setTz] = useState(DEFAULT_TZ)
@@ -145,8 +174,7 @@ export default function BookCall({ initialSlots }: { initialSlots: string[] }) {
           <p className="mt-5 font-serif text-3xl leading-tight">You&rsquo;re booked in.</p>
           <p className="mt-3 text-white/80">{whenLabel(booked.start, tz)}</p>
           <p className="mx-auto mt-4 max-w-sm text-sm leading-relaxed text-white/60">
-            The Google Meet invite is on its way to {booked.email}. Have your ad account handy and
-            we&rsquo;ll take it from there.
+            The Google Meet invite is on its way to {booked.email}. {copy.bookedNote}
           </p>
         </div>
       </Card>
@@ -156,7 +184,7 @@ export default function BookCall({ initialSlots }: { initialSlots: string[] }) {
   if (days.length === 0) {
     return (
       <Card>
-        <Heading />
+        <Heading label={copy.heading} />
         <div className="mt-5 grid grid-cols-3 gap-2" aria-busy="true" aria-label="Loading free times">
           {Array.from({ length: FIRST_TIMES }).map((_, i) => (
             <div key={i} className="h-12 animate-pulse rounded-xl bg-white/[0.07]" />
@@ -180,7 +208,7 @@ export default function BookCall({ initialSlots }: { initialSlots: string[] }) {
       return
     }
     if (!spend) {
-      setError('Pick your monthly Meta spend so we can prep the audit.')
+      setError(copy.spendError)
       return
     }
     setError('')
@@ -196,6 +224,7 @@ export default function BookCall({ initialSlots }: { initialSlots: string[] }) {
           email,
           phone,
           spend,
+          source: copy.source,
           timeZone: tz,
           meta: metaBrowserIds(),
           _gotcha: data.get('_gotcha'),
@@ -241,7 +270,7 @@ export default function BookCall({ initialSlots }: { initialSlots: string[] }) {
           <div className="flex items-baseline justify-between gap-3">
             <div>
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-white/50">
-                Free ad account audit · 30 min
+                {copy.badge}
               </p>
               <p className="mt-1.5 text-lg font-semibold">{whenLabel(picked, tz)}</p>
             </div>
@@ -328,7 +357,7 @@ export default function BookCall({ initialSlots }: { initialSlots: string[] }) {
             disabled={status === 'booking'}
             className="mt-5 flex w-full items-center justify-center rounded-full bg-brand-green px-6 py-4 text-base font-semibold text-white shadow-lg transition-all duration-300 hover:bg-brand-green-dark disabled:opacity-70"
           >
-            {status === 'booking' ? 'Booking…' : 'Book my free audit →'}
+            {status === 'booking' ? 'Booking…' : copy.submit}
           </button>
           <p className="mt-3 text-center text-xs text-white/45">
             Google Meet · the invite lands in your inbox straight away
@@ -340,7 +369,7 @@ export default function BookCall({ initialSlots }: { initialSlots: string[] }) {
 
   return (
     <Card>
-      <Heading />
+      <Heading label={copy.heading} />
 
       <div
         className="-mx-1 mt-4 flex gap-2 overflow-x-auto px-1 pb-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
@@ -417,11 +446,11 @@ function Card({ children }: { children: React.ReactNode }) {
   )
 }
 
-function Heading() {
+function Heading({ label }: { label: string }) {
   return (
     <div>
       <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-brand-green">
-        Free audit · 30 min · Google Meet
+        {label}
       </p>
       <p className="mt-1.5 text-lg font-semibold leading-snug">Pick a time that suits you:</p>
     </div>
