@@ -72,8 +72,9 @@ management + the creative that feeds it; creative-only available). Next.js 14. P
   place). Loop clips are lazy (lazy `<img>` poster, src only near screen, paused off screen). "apply for free ads"
   posts to `/api/free-ads` → Signal leads (name "Free ads: <domain>", no email). `#book` = `CalEmbed`. Site-wide
   metadata now says "Ecom Creative Agency"; share image `/media/og-upper-floor.png` (1200x630, kit orange)
-- `2026-12-22` — `/workwithus` offer is now a **free creative audit** of the ad account (no ads management, no
-  "creative and media, one team"); booking picker, fit lists and spend bands unchanged. Page still in the old green styling
+- `2026-12-22` — **`/workwithus` retired** (Archie: not needed). Page, `/api/book`, `/api/slots` and `lib/cal-api.ts`
+  deleted; `/workwithus` 307-redirects to `/` in `next.config.mjs`. Older `/workwithus` notes above are history
+  (code is in git before PR 5 if it's ever wanted back)
 
 ## E · Memory Map
 `memory/` (B.L.A.S.T. scheme): `project-brief` · `task-plan` · `findings` · `progress` ·
