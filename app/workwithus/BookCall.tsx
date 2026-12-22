@@ -241,7 +241,7 @@ export default function BookCall({ initialSlots }: { initialSlots: string[] }) {
           <div className="flex items-baseline justify-between gap-3">
             <div>
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-white/50">
-                Free ad account audit · 30 min
+                Free creative audit · 30 min
               </p>
               <p className="mt-1.5 text-lg font-semibold">{whenLabel(picked, tz)}</p>
             </div>
@@ -421,7 +421,7 @@ function Heading() {
   return (
     <div>
       <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-brand-green">
-        Free audit · 30 min · Google Meet
+        Free creative audit · 30 min · Google Meet
       </p>
       <p className="mt-1.5 text-lg font-semibold leading-snug">Pick a time that suits you:</p>
     </div>
