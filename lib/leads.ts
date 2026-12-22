@@ -15,7 +15,8 @@ const SECRET = process.env.SIGNAL_LEADS_SECRET ?? ''
 
 export type Lead = {
   name: string
-  email: string
+  /** Optional: the homepage free-ads form asks for WhatsApp, not email. */
+  email?: string
   company?: string
   message: string
 }

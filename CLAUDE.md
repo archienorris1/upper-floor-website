@@ -66,6 +66,13 @@ management + the creative that feeds it; creative-only available). Next.js 14. P
   `attendeePhoneNumber`, E.164). No full calendar: the day strip scrolls ~3 weeks; the Cal embed shows only if slots fail to load. **Any new required
   question in the Cal event breaks API bookings until the picker asks it too.** Other pages keep `CalEmbed`
 
+- `2026-12-22` — **homepage rebuilt for the rebrand** (Upper Floor = ecom **creative** agency, no media buying):
+  `app/page.tsx` → `components/home/Home.tsx` + `content.ts` + scoped `home.css` (`.ufh`), Inter via next/font,
+  brand kit #FC3401 / #000 / #F5F2EB / #272727. Media in `public/media/home/` (540x960 web cuts, never overwrite in
+  place). Loop clips are lazy (lazy `<img>` poster, src only near screen, paused off screen). "apply for free ads"
+  posts to `/api/free-ads` → Signal leads (name "Free ads: <domain>", no email). `#book` = `CalEmbed`. Site-wide
+  metadata now says "Ecom Creative Agency"; `/workwithus` (Meta ads audit) still says ads management
+
 ## E · Memory Map
 `memory/` (B.L.A.S.T. scheme): `project-brief` · `task-plan` · `findings` · `progress` ·
 `decisions` · `current-strategy` · `next-actions` · `bugs-and-risks` · `session-summaries`.

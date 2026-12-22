@@ -1,0 +1,94 @@
+/* Homepage (2026-12 rebrand). Every rule is scoped to .ufh so nothing leaks into
+   /portfolio, /workwithus or the other pages, which still use the old styles. */
+.ufh{font-family:var(--font-inter),Inter,'Helvetica Neue',Arial,sans-serif;color:#000;background:#000;width:100%;overflow-x:clip;-webkit-font-smoothing:antialiased}
+.ufh a{color:inherit}
+.ufh ::selection{background:#FC3401;color:#000}
+.ufh summary{cursor:pointer;list-style:none}
+.ufh summary::-webkit-details-marker{display:none}
+@keyframes ufmq{to{transform:translateX(-50%)}}
+.ufh .mq{display:flex;width:max-content;animation:ufmq 80s linear infinite}
+.ufh .mq.fast{animation-duration:40s}
+.ufh .mq.rev{animation-direction:reverse;animation-duration:140s}
+.ufh .mq:hover{animation-play-state:paused}
+.ufh.paused .mq{animation-play-state:paused}
+.ufh .mob{display:none}
+.ufh .vbtn{all:unset;cursor:pointer;display:block;position:relative;border-radius:20px;-webkit-tap-highlight-color:transparent}
+.ufh .vbtn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.ufh .vbtn:hover .snd{transform:scale(1.08)}
+.ufh .vframe{position:relative;aspect-ratio:9/16;border-radius:20px;overflow:hidden;background:#272727}
+.ufh .vframe img,.ufh .vframe video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;max-width:none}
+.ufh .snd{position:absolute;top:10px;right:10px;width:34px;height:34px;border-radius:999px;background:rgba(0,0,0,.72);color:#fff;display:flex;align-items:center;justify-content:center;transition:transform .15s ease-out}
+.ufh .ctl{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid #3A3A3A;color:#fff;font-size:15px;font-weight:600;box-sizing:border-box}
+.ufh .ctl:hover{border-color:#fff}
+.ufh .ctl:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.ufh .ctl.x{padding:0;width:48px;justify-content:center}
+.ufh .ferr{display:none;font-size:14px;font-weight:600;color:#FF8A70}
+.ufh label:has(:user-invalid) .ferr{display:block}
+.ufh :user-invalid{border-color:#FF8A70 !important}
+.ufh .field{font:inherit;font-weight:500;font-size:18px;padding:16px 18px;border-radius:14px;border:2px solid #3A3A3A;background:#272727;color:#fff;outline-color:#FC3401;width:100%}
+.ufh .herostrip{display:flex;justify-content:space-between;gap:16px;padding:8px max(5vw,16px) 0;margin-top:40px}
+.ufh .herostrip .vbtn{flex:0 1 200px;box-shadow:0 18px 40px rgba(0,0,0,.28)}
+.ufh .herostrip .vframe{background:#000}
+.ufh .stickycta{display:none}
+.ufh .vbadge{position:absolute;left:10px;top:10px;background:#FC3401;color:#000;font-size:13px;font-weight:600;letter-spacing:-.01em;padding:6px 10px;border-radius:999px;max-width:calc(100% - 64px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ufh .casecard{all:unset;cursor:pointer;box-sizing:border-box;background:#272727;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:14px;transition:transform .2s ease-out,background .2s}
+.ufh .casecard:hover{transform:translateY(-4px);background:#303030}
+.ufh .casecard:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.ufh .caselink{margin-top:auto;padding-top:10px;font-size:15px;font-weight:600;color:#fff;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#FC3401;text-decoration-thickness:2px}
+.ufh .casedlg{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.88);display:flex;align-items:center;justify-content:center;padding:24px;box-sizing:border-box}
+.ufh .casebox{background:#000;color:#fff;border:1px solid #272727;border-radius:28px;padding:36px;width:100%;max-width:1200px;max-height:calc(100vh - 48px);overflow:auto;box-sizing:border-box;display:flex;flex-direction:column;gap:28px}
+.ufh .caserow{display:flex;gap:12px;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}
+.ufh .qmark{background:linear-gradient(transparent 56%,#FC3401 56%,#FC3401 90%,transparent 90%);color:inherit;padding:0 .04em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.ufh .qchip{display:inline-flex;align-items:center;height:40px;padding:0 18px;border-radius:999px;background:#000}
+.ufh .qwall{display:flex;flex-wrap:wrap;justify-content:center;gap:36px 22px;padding-top:8px}
+.ufh .qb{margin:0;flex:0 1 392px;box-sizing:border-box;border-radius:30px 30px 30px 8px;padding:26px 28px 30px;display:flex;flex-direction:column;gap:22px;transform:rotate(var(--r)) translateY(var(--y));transition:transform .45s cubic-bezier(.2,.8,.2,1);box-shadow:0 18px 40px -24px rgba(0,0,0,.45)}
+.ufh .qb:hover{transform:rotate(0deg) translateY(calc(var(--y) - 8px))}
+.ufh .g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.ufh .g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.ufh .calcard{margin-top:8px;width:100%;max-width:64rem;align-self:center;overflow:hidden;border-radius:28px;background:#fff}
+@media (max-width:1000px){.ufh .herostrip .vbtn:nth-child(n+4){display:none}.ufh .g3,.ufh .g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){
+.ufh .qwall{gap:16px}
+.ufh .qb{flex-basis:92%;padding:20px 22px 24px;gap:16px;transform:rotate(calc(var(--r) * .5))}
+.ufh .qb:hover{transform:rotate(calc(var(--r) * .5))}
+.ufh .qb:nth-child(odd){margin-right:auto}
+.ufh .qb:nth-child(even){margin-left:auto}
+.ufh .qb blockquote{font-size:19px !important}
+.ufh .g3,.ufh .g4{grid-template-columns:minmax(0,1fr)}
+.ufh .navlinks{display:none !important}
+.ufh .sec{padding-top:72px !important;padding-bottom:72px !important}
+.ufh .dh{font-size:23vw !important;line-height:.82 !important}
+@supports (animation-timeline: scroll()){.ufh .stickycta{animation:ctain linear both;animation-timeline:scroll(root);animation-range:0 640px}}
+@supports not (animation-timeline: scroll()){.ufh .herobtns a[href="#apply"]{display:none !important}}
+.ufh .mob{display:inline}
+.ufh .swipe{display:flex !important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px !important;margin:0 -16px;padding:0 16px 4px;scrollbar-width:none}
+.ufh .swipe::-webkit-scrollbar{display:none}
+.ufh .swipe>*{flex:0 0 80%;scroll-snap-align:start;box-sizing:border-box;padding:22px 20px !important;border-radius:20px;background:rgba(127,127,127,.14)}
+.ufh .fcap span{display:block}
+.ufh .ftitle{font-size:28px !important}
+.ufh .fhead{flex-direction:column;align-items:flex-start !important;gap:10px !important}
+.ufh .dfree{font-size:19vw !important}
+.ufh .res{grid-template-columns:repeat(2,minmax(0,1fr)) !important;margin-bottom:56px !important}
+.ufh .casecard{padding:20px 16px !important;gap:10px !important}
+.ufh .casebox{padding:22px 18px !important;border-radius:22px !important}
+.ufh .casedlg{padding:10px !important}
+.ufh .resnum{font-size:40px !important}
+.ufh .reelcard{width:180px !important}
+.ufh .staticimg{height:240px !important}
+.ufh .tick{font-size:19px !important}
+.ufh .tlogo{margin:0 26px !important;transform:scale(.85)}
+.ufh .labsub{display:none}
+.ufh .formpad{padding:26px 20px !important;border-radius:22px !important}
+.ufh .navlogo{height:62px !important}
+.ufh .herobtns{width:100%}
+.ufh .herobtns a{flex:1 1 100%;width:100%;text-align:center;justify-content:center}
+.ufh .herostrip{overflow-x:auto;justify-content:flex-start;gap:12px;padding:8px 16px 12px;scrollbar-width:none;scroll-snap-type:x mandatory}
+.ufh .herostrip::-webkit-scrollbar{display:none}
+.ufh .herostrip .vbtn{flex:0 0 132px;scroll-snap-align:start;transform:none !important}
+.ufh .herostrip .vbtn:nth-child(n+4){display:block}
+.ufh .stickycta{display:flex;position:fixed;left:16px;right:16px;bottom:16px;z-index:20;justify-content:center;align-items:center;min-height:56px;border-radius:999px;background:#000;color:#fff;font-weight:600;font-size:18px;text-decoration:none;box-shadow:0 12px 30px rgba(0,0,0,.35)}
+.ufh footer.sec{padding-bottom:104px !important}
+.ufh .calcard{border-radius:20px;margin:0 -8px;width:calc(100% + 16px)}
+}
+@keyframes ctain{0%,70%{opacity:0;transform:translateY(140%);pointer-events:none}100%{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ufh .casecard,.ufh .snd,.ufh .qb{transition:none}.ufh .mq{animation:none}}
