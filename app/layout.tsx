@@ -14,19 +14,19 @@ const SITE_URL = 'https://upperfloor.co'
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'Upper Floor | Ecom Marketing Agency',
+    default: 'Upper Floor | Ecom Creative Agency',
     template: '%s | Upper Floor',
   },
   description:
-    'Upper Floor is the ecom marketing agency behind brands doing $700k months. Meta ads management and the creative that feeds it: UGC ads, organic social and creative strategy that turn ecommerce products into brands people buy.',
+    'Upper Floor is the ecom creative agency behind brands doing $700k months. Creative strategy, UGC, AI video and statics for ecom brands, delivered every week.',
   keywords: [
-    'ecom marketing agency',
-    'ecommerce marketing agency',
-    'Meta ads agency',
-    'Meta ads management for ecommerce',
-    'UGC ads agency',
-    'marketing agency for ecommerce brands',
+    'ecom creative agency',
     'ecommerce creative agency',
+    'Meta ad creative',
+    'UGC ads agency',
+    'AI video ads',
+    'static ads for ecommerce',
+    'creative agency for ecommerce brands',
     'UGC ads',
     'organic social for ecommerce',
     'paid social creative',
@@ -52,9 +52,9 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: 'Upper Floor | Ecom Marketing Agency',
+    title: 'Upper Floor | Ecom Creative Agency',
     description:
-      'Meta ads management and the creative that feeds it. UGC ads, organic social and creative strategy that turn ecommerce products into brands people buy.',
+      'Ads people stop for. Creative strategy, UGC, AI video and statics for ecom brands, delivered every week.',
     type: 'website',
     url: SITE_URL,
     siteName: 'Upper Floor',
@@ -64,15 +64,15 @@ export const metadata: Metadata = {
         url: '/media/hero-poster.jpg',
         width: 1280,
         height: 720,
-        alt: 'Upper Floor, the ecom marketing agency',
+        alt: 'Upper Floor, the ecom creative agency',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Upper Floor | Ecom Marketing Agency',
+    title: 'Upper Floor | Ecom Creative Agency',
     description:
-      'Meta ads management and the creative that feeds it, for ecommerce brands that want to become brands people buy.',
+      'Ads people stop for. Creative strategy, UGC, AI video and statics for ecom brands, delivered every week.',
     images: ['/media/hero-poster.jpg'],
   },
 }
@@ -84,14 +84,14 @@ const organizationJsonLd = {
   url: SITE_URL,
   logo: `${SITE_URL}/media/logo-black.png`,
   description:
-    'Upper Floor is an ecom marketing agency. Meta ads management, UGC ads, organic social and creative strategy for ecommerce brands.',
+    'Upper Floor is an ecom creative agency. Creative strategy, UGC, AI video and statics for ecommerce brands.',
   email: 'info@upperfloor.co',
   founder: [
     { '@type': 'Person', name: 'Archie Norris' },
     { '@type': 'Person', name: 'Jack Buster-Weston' },
   ],
   knowsAbout: [
-    'Meta ads management',
+    'Meta ad creative',
     'ecommerce content',
     'UGC ads',
     'organic social media',
