@@ -21,17 +21,17 @@ import { freeSlots } from '@/lib/cal-api'
 export const metadata: Metadata = {
   title: 'Work With Us',
   description:
-    'Upper Floor is a marketing agency for ecom brands: Meta ads management plus the creative that feeds it, from UGC and talking heads to animated explainers and product motion ads. Real creative direction, no slop. Book a free Meta ad account audit.',
+    'Upper Floor is a creative agency for ecom brands: Meta ad creative every week, from UGC and AI video to animated explainers and statics. Real creative direction, no slop. Book a free creative audit of your ad account.',
   alternates: { canonical: '/workwithus' },
   robots: { index: false, follow: true },
   openGraph: {
     title: 'Work With Upper Floor',
     description:
-      'Meta ads and the creative behind them for ecom brands doing real numbers. Book a free ad account audit.',
+      'Meta ad creative for ecom brands doing real numbers. Book a free creative audit of your ad account.',
     type: 'website',
     url: 'https://upperfloor.co/workwithus',
     siteName: 'Upper Floor',
-    images: [{ url: '/media/hero-poster.jpg', width: 1280, height: 720, alt: 'Upper Floor' }],
+    images: [{ url: '/media/og-upper-floor.png', width: 1200, height: 630, alt: 'Upper Floor, ads people stop for' }],
   },
 }
 
@@ -62,8 +62,8 @@ const STATS = [
 const PILLARS = [
   {
     num: '01',
-    title: 'Creative and media, one team',
-    body: 'Every piece starts with a real idea: the hook, the angle, the reason to stop scrolling. The same people run the Meta account, so what the ad manager tells us goes straight back into the next brief.',
+    title: 'Creative first, nothing else',
+    body: 'Every piece starts with a real idea: the hook, the angle, the reason to stop scrolling. We don\u2019t buy media, so every hour goes into the ads, and your results go straight back into the next brief.',
   },
   {
     num: '02',
@@ -73,7 +73,7 @@ const PILLARS = [
   {
     num: '03',
     title: 'A quality bar we actually hold',
-    body: 'If we would not run it for our own brand, it does not ship, and that goes for the ad account as much as the creative. That is why we keep the client list short.',
+    body: 'If we would not run it for our own brand, it does not ship. That is why we keep the client list short.',
   },
 ]
 
@@ -84,7 +84,7 @@ const FIT = [
   'You are an established ecom brand with consistent sales behind you.',
   'You are already running Meta ads, ideally spending £15k+ a month.',
   'You sell a physical product that people can see on camera.',
-  'You want creative and media handled by one team, for the long run.',
+  'You want a steady supply of new ads every week, for the long run.',
 ]
 
 const NOT_FIT = [
@@ -101,8 +101,8 @@ const CALL_STEPS = [
   },
   {
     num: '2',
-    title: 'We audit your ad account',
-    body: 'Structure, spend, creative and tracking: what is working, what is not and where the budget is leaking.',
+    title: 'We audit your creative',
+    body: 'Which ads are carrying the account, which are tiring, and the angles and formats you are missing.',
   },
   {
     num: '3',
@@ -114,11 +114,11 @@ const CALL_STEPS = [
 const FAQ = [
   {
     q: 'What does the audit cover?',
-    a: 'Your campaign and ad set structure, where the budget is going, which creative is carrying the account, your pixel and tracking set-up, and the biggest wins we can see. A second pair of eyes from people who live in ad accounts.',
+    a: 'The ads live in your account right now: which ones are carrying it, which are tiring, the hooks, angles and formats you are not testing yet, and what your competitors are running. You leave knowing what to make next.',
   },
   {
     q: 'Do you run the ads as well as make the creative?',
-    a: 'Yes. Most clients hand us the Meta account and the creative together, because the two feed each other: what we see in the ad manager shapes the next brief. If you only need creative, we can do that too.',
+    a: 'No. We are purely creative. Your team or your media buyer runs the account, and we make what goes into it, with your results feeding every next brief.',
   },
   {
     q: 'What does the call cost?',
@@ -224,11 +224,11 @@ export default async function WorkWithUsPage() {
                 For established ecom brands
               </p>
               <h1 className="hero-load hero-load-2 mt-3 font-serif text-[2rem] leading-[1.08] tracking-headline md:mt-4 md:text-5xl">
-                A second pair of eyes on your Meta account.
+                A second pair of eyes on your ads.
               </h1>
               <p className="hero-load hero-load-3 mx-auto mt-3 max-w-md text-[15px] leading-snug text-white/75 md:mt-4 md:text-base">
-                A free 30-minute audit of your ad account. You leave with a plan, from the team
-                behind $700k months.
+                A free 30-minute creative audit of your ad account. You leave knowing what to make
+                next, from the team behind $700k months.
               </p>
             </div>
 
@@ -493,7 +493,7 @@ export default async function WorkWithUsPage() {
             <p className="mt-6 font-serif text-2xl md:text-3xl">Archie Norris and Jack Buster-Weston</p>
             <p className="mx-auto mt-4 max-w-md text-base leading-relaxed text-brand-ink/70">
               The founders, not a sales rep. We have grown our own brands and communities, and we
-              make the creative and run the Meta ads that sell more.
+              make the Meta ads that sell more.
             </p>
           </div>
         </section>

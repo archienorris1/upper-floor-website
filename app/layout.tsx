@@ -61,9 +61,9 @@ export const metadata: Metadata = {
     locale: 'en_GB',
     images: [
       {
-        url: '/media/hero-poster.jpg',
-        width: 1280,
-        height: 720,
+        url: '/media/og-upper-floor.png',
+        width: 1200,
+        height: 630,
         alt: 'Upper Floor, the ecom creative agency',
       },
     ],
@@ -73,7 +73,7 @@ export const metadata: Metadata = {
     title: 'Upper Floor | Ecom Creative Agency',
     description:
       'Ads people stop for. Creative strategy, UGC, AI video and statics for ecom brands, delivered every week.',
-    images: ['/media/hero-poster.jpg'],
+    images: ['/media/og-upper-floor.png'],
   },
 }
 
