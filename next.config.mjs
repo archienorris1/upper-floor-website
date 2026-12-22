@@ -27,6 +27,10 @@ const nextConfig = {
   // instead of being served from this site.
   async redirects() {
     return [
+      // /workwithus (the old Meta ads landing page) was retired 2026-12-22. Old ads and
+      // links land on the homepage instead of a 404.
+      { source: '/workwithus', destination: '/', permanent: false },
+      { source: '/workwithus/:path*', destination: '/', permanent: false },
       { source: '/signal', destination: 'https://signal.upperfloor.co', permanent: true },
       { source: '/signal/:path*', destination: 'https://signal.upperfloor.co', permanent: true },
     ]

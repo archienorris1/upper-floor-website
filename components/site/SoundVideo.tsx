@@ -13,7 +13,7 @@ import {
 
 /* ─────────────────────────────────────────────
    Tap-for-sound video cards, shared by /portfolio
-   and /workwithus. Videos autoplay muted when in
+   (it was also used by the retired /workwithus). Videos autoplay muted when in
    view; tapping one unmutes it and mutes the rest.
 
    Loading is deliberately lazy. A card renders only
